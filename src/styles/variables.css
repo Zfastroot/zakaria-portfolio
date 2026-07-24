@@ -1,0 +1,43 @@
+:root {
+  --background: #f8fbff;
+  --background-glow: rgba(8, 124, 255, 0.18);
+  --surface: #ffffff;
+  --surface-soft: #f4f8fd;
+  --text-primary: #0f172a;
+  --text-secondary: #516071;
+  --border: #dce7f3;
+  --border-strong: #bfdbff;
+  --accent: #0978ff;
+  --accent-secondary: #6d5dfc;
+  --accent-cyan: #07c8ff;
+  --card-background: rgba(255, 255, 255, 0.78);
+  --nav-background: rgba(248, 251, 255, 0.84);
+  --floating-background: rgba(255, 255, 255, 0.82);
+  --button-text: #ffffff;
+  --focus: #f59e0b;
+  --shadow: 0 24px 70px rgba(20, 54, 100, 0.11);
+  --glow-shadow: 0 0 90px rgba(8, 124, 255, 0.24);
+  --container-max: 1210px;
+  --transition-base: 180ms ease;
+}
+
+[data-theme='dark'] {
+  --background: #020817;
+  --background-glow: rgba(4, 129, 255, 0.3);
+  --surface: #061426;
+  --surface-soft: #081a2f;
+  --text-primary: #f8fafc;
+  --text-secondary: #a6b3c4;
+  --border: #17304f;
+  --border-strong: #1b8dff;
+  --accent: #1686ff;
+  --accent-secondary: #00c8ff;
+  --accent-cyan: #00c8ff;
+  --card-background: rgba(6, 20, 38, 0.76);
+  --nav-background: rgba(2, 8, 23, 0.82);
+  --floating-background: rgba(7, 20, 39, 0.82);
+  --button-text: #ffffff;
+  --focus: #38bdf8;
+  --shadow: 0 28px 85px rgba(0, 0, 0, 0.5);
+  --glow-shadow: 0 0 110px rgba(0, 200, 255, 0.34);
+}
