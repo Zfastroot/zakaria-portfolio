@@ -126,17 +126,143 @@ const submittedProjects = [
   },
 ]
 
-const remainingPlaceholders = Array.from({ length: 17 }, (_, index) => {
-  const number = index + 17
-
-  return {
-    title: `Project ${String(number).padStart(2, '0')}`,
-    category: 'Archive Project',
+const additionalProjects = [
+  {
+    title: 'Chrona HR',
+    category: 'Human Resources',
     description:
-      'Additional completed project from the broader portfolio archive. Details and repository links can be added here.',
-    technologies: ['Development', 'Problem solving', 'Delivery'],
-    href: 'https://github.com/Zfastroot/',
-  }
-})
+      'Attendance and working-hours system for employee schedules, overtime, absences and monthly HR reports.',
+    technologies: ['Desktop app', 'Attendance', 'Reports'],
+    href: '#/projects/chrona-hr',
+  },
+  {
+    title: 'Medora Clinic',
+    category: 'Clinic Management',
+    description:
+      'Clinic administration app for appointments, patient files, waiting queues, consultations and payments.',
+    technologies: ['Desktop app', 'Patients', 'Appointments'],
+    href: '#/projects/medora-clinic',
+  },
+  {
+    title: 'Rentora Cars',
+    category: 'Car Rental',
+    description:
+      'Vehicle-rental platform for cars, customers, reservations, contracts, deposits and condition reports.',
+    technologies: ['Desktop app', 'Mobile app', 'Contracts'],
+    href: '#/projects/rentora-cars',
+  },
+  {
+    title: 'Hotelia Manager',
+    category: 'Hotel Platform',
+    description:
+      'Hotel and guesthouse platform for rooms, reservations, guests, check-in, housekeeping and payments.',
+    technologies: ['Web platform', 'Reservations', 'Dashboard'],
+    href: '#/projects/hotelia-manager',
+  },
+  {
+    title: 'PharmaCare Stock',
+    category: 'Pharmacy Stock',
+    description:
+      'Pharmacy inventory app for medicines, sales, suppliers, expiration dates, stock alerts and reports.',
+    technologies: ['Offline desktop', 'Barcode', 'Expiration alerts'],
+    href: '#/projects/pharmacare-stock',
+  },
+  {
+    title: 'Dentiva Office',
+    category: 'Dental Clinic',
+    description:
+      'Dental-clinic app for patients, appointments, treatment plans, dental records, documents and payments.',
+    technologies: ['Desktop app', 'Dental records', 'Reminders'],
+    href: '#/projects/dentiva-office',
+  },
+  {
+    title: 'ParcelFlow',
+    category: 'Delivery Platform',
+    description:
+      'Parcel and local-delivery solution for orders, drivers, delivery status, proof of delivery and cash collection.',
+    technologies: ['Driver app', 'Dashboard', 'Tracking'],
+    href: '#/projects/parcelflow',
+  },
+  {
+    title: 'Cleanora Services',
+    category: 'Cleaning Services',
+    description:
+      'Cleaning-company system for customers, appointments, employee assignments, checklists, photos and payments.',
+    technologies: ['Mobile app', 'Dashboard', 'Checklists'],
+    href: '#/projects/cleanora-services',
+  },
+  {
+    title: 'VetCare Plus',
+    category: 'Veterinary Clinic',
+    description:
+      'Veterinary app for animal profiles, owners, appointments, vaccinations, treatments, documents and payments.',
+    technologies: ['Desktop app', 'Medical history', 'Reminders'],
+    href: '#/projects/vetcare-plus',
+  },
+  {
+    title: 'FormaCenter',
+    category: 'Training Center',
+    description:
+      'Training-center platform for students, instructors, courses, groups, attendance, payments and certificates.',
+    technologies: ['Web platform', 'Education', 'Certificates'],
+    href: '#/projects/formacenter',
+  },
+  {
+    title: 'CareHome Connect',
+    category: 'Home Care',
+    description:
+      'Home-care coordination platform for beneficiaries, caregivers, family updates, visits and agency dashboards.',
+    technologies: ['Caregiver app', 'Family dashboard', 'Scheduling'],
+    href: '#/projects/carehome-connect',
+  },
+  {
+    title: 'MarketPOS',
+    category: 'Point of Sale',
+    description:
+      'Offline point-of-sale app for retail checkout, products, receipts, customer credit, cash register and reports.',
+    technologies: ['Offline desktop', 'POS', 'Inventory'],
+    href: '#/projects/marketpos',
+  },
+  {
+    title: 'TravelDesk Pro',
+    category: 'Travel Agency',
+    description:
+      'Travel-agency solution for customers, packages, reservations, documents, suppliers, payments and travel files.',
+    technologies: ['Desktop app', 'Reservations', 'Documents'],
+    href: '#/projects/traveldesk-pro',
+  },
+  {
+    title: 'AssociaLink',
+    category: 'Nonprofit Platform',
+    description:
+      'Association platform for members, donations, volunteers, beneficiaries, activities, expenses and transparency reports.',
+    technologies: ['Web platform', 'Donations', 'Reports'],
+    href: '#/projects/associalink',
+  },
+  {
+    title: 'InsuraDesk',
+    category: 'Insurance Agency',
+    description:
+      'Insurance-agency app for customers, policies, renewals, claims, payments, documents and agency reports.',
+    technologies: ['Desktop app', 'Policies', 'Renewals'],
+    href: '#/projects/insuradesk',
+  },
+  {
+    title: 'QueueMate',
+    category: 'Queue Management',
+    description:
+      'Digital queue solution for tickets, service categories, display screens, employee calling and waiting-time reports.',
+    technologies: ['Tablet app', 'Display screen', 'Analytics'],
+    href: '#/projects/queuemate',
+  },
+  {
+    title: 'CashControl Lite',
+    category: 'Financial Management',
+    description:
+      'Simple cash and expense app for income, expenses, cashbox, bank accounts, receipts, reports and budget alerts.',
+    technologies: ['Desktop app', 'Finance', 'Reports'],
+    href: '#/projects/cashcontrol-lite',
+  },
+]
 
-export const projectArchive = [...knownProjects, ...submittedProjects, ...remainingPlaceholders]
+export const projectArchive = [...knownProjects, ...submittedProjects, ...additionalProjects]

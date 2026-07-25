@@ -1,5 +1,427 @@
 import { assetPath } from '../utils/assetPath.js'
 
+const createConceptProject = ({
+  slug,
+  title,
+  eyebrow,
+  summary,
+  description,
+  applicationType,
+  problem,
+  workflow,
+  features,
+  technologies,
+}) => ({
+  slug,
+  title,
+  eyebrow,
+  summary,
+  description,
+  role: `${applicationType} concept and product planning`,
+  timeline: applicationType,
+  externalUrl: 'https://github.com/Zfastroot/',
+  applicationType,
+  problem,
+  workflow,
+  gallery: [],
+  features,
+  technologies,
+})
+
+const additionalProjectDetails = [
+  createConceptProject({
+    slug: 'chrona-hr',
+    title: 'Chrona HR',
+    eyebrow: 'Human Resources',
+    summary:
+      'Chrona HR is an attendance and working-hours management system for small and medium-sized companies.',
+    description:
+      'The application centralizes employee attendance, work schedules, leave, lateness, overtime and monthly HR reporting. It helps human-resources teams prepare reliable salary-related calculations without depending on manual spreadsheet work.',
+    applicationType: 'Desktop human-resources application',
+    problem:
+      'Attendance devices often only record entry and exit times, leaving HR teams to calculate working hours, overtime, lateness and absences manually.',
+    workflow:
+      'Attendance data is imported from a device, badge system, QR scanner or Excel file. The app compares records with each employee schedule, calculates hours and exceptions, then produces monthly reports.',
+    features: [
+      'Attendance import from fingerprint devices, badges, QR scanners or Excel',
+      'Automatic normal hours, break, missing-hour and overtime calculation',
+      'Paid leave, medical leave, unjustified absence and holiday records',
+      'Lateness and early-departure monitoring',
+      'Employee profiles with department, schedule and contract details',
+      'Monthly HR reports for salary preparation',
+    ],
+    technologies: ['Desktop app', 'Attendance', 'Working hours', 'HR reports', 'Excel import'],
+  }),
+  createConceptProject({
+    slug: 'medora-clinic',
+    title: 'Medora Clinic',
+    eyebrow: 'Clinic Management',
+    summary:
+      'Medora Clinic is a desktop clinic-management application for appointments, patient files, waiting queues, consultations and payments.',
+    description:
+      'The application helps receptionists and healthcare professionals organize daily clinic administration from one system. It improves appointment tracking, waiting-room visibility, consultation history and payment follow-up.',
+    applicationType: 'Desktop clinic-management application',
+    problem:
+      'Small clinics may rely on notebooks, phone calls and separated patient files, causing lost appointments, long waits, incomplete records and payment confusion.',
+    workflow:
+      'Reception creates patient profiles and appointments. Arriving patients enter a digital queue. The healthcare professional updates the consultation file, and reception records payment or schedules follow-up.',
+    features: [
+      'Patient registration with contact and administrative information',
+      'Appointment scheduling, updates and cancellation',
+      'Waiting queue for arrived, waiting and received patients',
+      'Consultation history with observations and documents',
+      'Payment, unpaid amount and receipt tracking',
+      'Daily clinic dashboard for appointments and revenue',
+    ],
+    technologies: ['Desktop app', 'Patient records', 'Appointments', 'Queue', 'Payments'],
+  }),
+  createConceptProject({
+    slug: 'rentora-cars',
+    title: 'Rentora Cars',
+    eyebrow: 'Car Rental',
+    summary:
+      'Rentora Cars is a vehicle-rental management system for agencies that manage vehicles, customers, reservations and contracts.',
+    description:
+      'The platform centralizes vehicle availability, customer documents, rental contracts, payments, deposits and condition reports. It helps agencies avoid double reservations and document-related disputes.',
+    applicationType: 'Desktop application plus customer mobile app',
+    problem:
+      'Rental agencies using paper contracts and spreadsheets can face double reservations, missing documents, payment mistakes and disputes about vehicle damage.',
+    workflow:
+      'The agency registers vehicles and prices, checks availability for a request, creates the reservation, stores customer documents, generates the contract, records vehicle condition and closes the rental on return.',
+    features: [
+      'Vehicle records with model, mileage, category, insurance and availability',
+      'Customer identity, driving-license documents and rental history',
+      'Reservation management that prevents vehicle conflicts',
+      'Rental contract generation with dates, price, deposit and limits',
+      'Before-and-after vehicle inspection with photos',
+      'Payment, deposit, refund and late-fee tracking',
+    ],
+    technologies: ['Desktop app', 'Mobile app', 'Reservations', 'Contracts', 'Inspection'],
+  }),
+  createConceptProject({
+    slug: 'hotelia-manager',
+    title: 'Hotelia Manager',
+    eyebrow: 'Hotel Platform',
+    summary:
+      'Hotelia Manager is a private platform for hotels and guesthouses to manage rooms, reservations, guests, payments and housekeeping.',
+    description:
+      'The platform connects reception, housekeeping, accounting and management through separate accounts. It gives small hospitality businesses a central system for room availability, guest stays and daily revenue.',
+    applicationType: 'Private web platform',
+    problem:
+      'Small hotels that manage reservations through notebooks, phone calls and different booking channels risk double bookings, unclear availability, delayed cleaning and payment mistakes.',
+    workflow:
+      'Reception registers room data and prices, blocks rooms for reservations, records guest identity and payment at check-in, marks rooms for cleaning at check-out and lets managers follow occupancy and revenue.',
+    features: [
+      'Room management with category, capacity, price and equipment',
+      'Reservation creation, modification, cancellation and confirmation',
+      'Guest registration with identity documents and previous stays',
+      'Check-in and check-out workflows',
+      'Housekeeping notifications for cleaning and inspection',
+      'Hotel dashboard for occupancy, arrivals, departures and revenue',
+    ],
+    technologies: ['Web platform', 'Reservations', 'Housekeeping', 'Payments', 'Dashboard'],
+  }),
+  createConceptProject({
+    slug: 'pharmacare-stock',
+    title: 'PharmaCare Stock',
+    eyebrow: 'Pharmacy Stock',
+    summary:
+      'PharmaCare Stock is an offline pharmacy-management application for medicines, sales, suppliers, expiration dates and stock quantities.',
+    description:
+      'The application helps pharmacy employees find products quickly and maintain accurate inventory. It is built around medicine batches, expiration alerts, barcode scanning, supplier follow-up and stock reports.',
+    applicationType: 'Offline desktop application',
+    problem:
+      'Pharmacies manage many products with different quantities and expiration dates, and manual management can cause expired products, unavailable medicines and stock errors.',
+    workflow:
+      'Medicines are registered or imported. Supplier deliveries are scanned with quantities and expiration dates. During sales, products are scanned, stock updates automatically and alerts warn about low stock or approaching expiration.',
+    features: [
+      'Medicine records with category, supplier, prices and quantity',
+      'Barcode scanning for reception and sales',
+      'Batch and expiration-date monitoring',
+      'Sales totals, payments and stock updates',
+      'Low-stock alerts for supplier ordering',
+      'Supplier records, invoices and sales reports',
+    ],
+    technologies: ['Offline desktop', 'Barcode', 'Inventory', 'Expiration alerts', 'Reports'],
+  }),
+  createConceptProject({
+    slug: 'dentiva-office',
+    title: 'Dentiva Office',
+    eyebrow: 'Dental Clinic',
+    summary:
+      'Dentiva Office is a dental-clinic application for patients, appointments, treatment plans, dental records and follow-up visits.',
+    description:
+      'The application centralizes administrative and treatment information for dentists and small dental clinics. It supports long treatment processes by connecting records, images, appointments, payments and reminders to the same patient profile.',
+    applicationType: 'Desktop dental-clinic application',
+    problem:
+      'Dental clinics that store appointments, treatment plans, images and payments in separate files struggle to review full patient history and follow long treatments.',
+    workflow:
+      'Reception registers the patient and appointment. The dentist opens the dental record, adds observations, creates a treatment plan, attaches documents and schedules follow-up reminders.',
+    features: [
+      'Patient profiles with medical notes, allergies and documents',
+      'Appointment calendar for consultations and emergency visits',
+      'Dental record for each tooth and planned procedures',
+      'Treatment plans with procedures, prices and payment stages',
+      'Prescriptions, X-rays, photos and document storage',
+      'Payment tracking and follow-up reminders',
+    ],
+    technologies: ['Desktop app', 'Dental records', 'Appointments', 'Documents', 'Reminders'],
+  }),
+  createConceptProject({
+    slug: 'parcelflow',
+    title: 'ParcelFlow',
+    eyebrow: 'Delivery Platform',
+    summary:
+      'ParcelFlow is a parcel and local-delivery management solution for small delivery companies and online sellers.',
+    description:
+      'The solution organizes delivery orders, customers, drivers, delivery addresses, payment collection and proof of delivery. It gives the office a clear view of each parcel from collection to delivery or return.',
+    applicationType: 'Driver mobile app plus private web dashboard',
+    problem:
+      'Small delivery teams that use calls, handwritten lists and messaging groups can lose orders, miss payments and struggle to prove delivery responsibility.',
+    workflow:
+      'The company creates or imports orders, assigns them to drivers by area or route, drivers update statuses in the mobile app, capture proof of delivery and the dashboard calculates collected cash.',
+    features: [
+      'Delivery orders with customer, address, parcel and payment details',
+      'Driver assignment by availability, area or route',
+      'Status tracking from assigned to delivered, rejected or returned',
+      'Proof of delivery through signature, photo or confirmation code',
+      'Cash collection and driver amount tracking',
+      'Delivery reports for successful, failed and returned parcels',
+    ],
+    technologies: ['Driver app', 'Web dashboard', 'Tracking', 'Proof of delivery', 'Reports'],
+  }),
+  createConceptProject({
+    slug: 'cleanora-services',
+    title: 'Cleanora Services',
+    eyebrow: 'Cleaning Services',
+    summary:
+      'Cleanora Services is a cleaning-company management system for appointments, teams, checklists, supplies and payments.',
+    description:
+      'The system helps companies that provide cleaning for homes, offices, hotels and commercial properties. It structures service requests, assigns employees, tracks completion and gives the office a completed report for every visit.',
+    applicationType: 'Mobile application plus private management dashboard',
+    problem:
+      'Cleaning companies that coordinate by phone and messaging apps can miss appointments, leave responsibilities unclear and receive customer complaints about incomplete work.',
+    workflow:
+      'The office registers the customer, schedules the service and assigns a cleaner. The employee receives instructions and a checklist, uploads confirmation photos, and the office records payment after completion.',
+    features: [
+      'Customer records with addresses and service preferences',
+      'One-time and recurring cleaning appointments',
+      'Employee assignment by availability, location and service type',
+      'Digital cleaning checklists for each location',
+      'Before-and-after photo confirmation',
+      'Supply usage and payment management',
+    ],
+    technologies: ['Mobile app', 'Dashboard', 'Scheduling', 'Checklists', 'Photos'],
+  }),
+  createConceptProject({
+    slug: 'vetcare-plus',
+    title: 'VetCare Plus',
+    eyebrow: 'Veterinary Clinic',
+    summary:
+      'VetCare Plus is a veterinary management application for animals, owners, appointments, vaccinations, treatments and payments.',
+    description:
+      'The app gives veterinary clinics a complete medical and administrative record for every animal. It connects owner data, animal profiles, consultations, vaccinations, documents, reminders and payments.',
+    applicationType: 'Desktop veterinary-clinic application',
+    problem:
+      'Veterinary clinics using paper files can struggle to search animal records, remember vaccinations and connect animals with their owners.',
+    workflow:
+      'Reception creates owner and animal profiles. The veterinarian records diagnoses, treatments and prescriptions. Vaccinations and visits are scheduled, reminders are sent and payments stay connected to the animal file.',
+    features: [
+      'Animal profiles with species, breed, age, weight and identification',
+      'Owner management connected to multiple animals',
+      'Appointment scheduling for consultations and vaccinations',
+      'Medical history with diagnoses, treatments and allergies',
+      'Vaccination reminders and document storage',
+      'Payment management for consultations and treatments',
+    ],
+    technologies: ['Desktop app', 'Medical history', 'Appointments', 'Vaccinations', 'Payments'],
+  }),
+  createConceptProject({
+    slug: 'formacenter',
+    title: 'FormaCenter',
+    eyebrow: 'Training Center',
+    summary:
+      'FormaCenter is a private platform for language centres, professional-training schools and private educational institutes.',
+    description:
+      'The platform connects students, instructors, administration employees and the centre director. It centralizes courses, groups, schedules, attendance, educational materials, payments and certificates.',
+    applicationType: 'Private web platform',
+    problem:
+      'Training centres that use separate spreadsheets and messaging groups can face schedule conflicts, missing attendance records and confusion about unpaid fees.',
+    workflow:
+      'Administration creates programs, groups, schedules and instructor accounts. Students are assigned to groups, instructors record attendance and upload materials, and the director tracks enrolment, attendance and payments.',
+    features: [
+      'Student registration with program, level and documents',
+      'Course, group, classroom and schedule management',
+      'Instructor assignment to groups and teaching schedules',
+      'Attendance tracking for every session',
+      'Educational material uploads and student access',
+      'Payment tracking, certificates and director dashboard',
+    ],
+    technologies: ['Web platform', 'Education', 'Attendance', 'Payments', 'Certificates'],
+  }),
+  createConceptProject({
+    slug: 'carehome-connect',
+    title: 'CareHome Connect',
+    eyebrow: 'Home Care',
+    summary:
+      'CareHome Connect is a home-care coordination platform for agencies assisting elderly people or individuals needing daily support.',
+    description:
+      'The platform connects caregivers, coordinators, families and agency managers. It structures beneficiary information, caregiver scheduling, visit confirmation, care checklists, family updates and incident reporting.',
+    applicationType: 'Caregiver mobile app plus private family dashboard',
+    problem:
+      'Home-care agencies coordinating through calls and messaging apps can struggle to confirm visits, communicate with families and maintain clear service history.',
+    workflow:
+      'The agency creates a beneficiary profile and required services. Caregivers are assigned to visits, confirm arrival, complete checklists, add observations and share authorized updates with families and managers.',
+    features: [
+      'Beneficiary profiles with emergency contacts and care instructions',
+      'Caregiver scheduling by availability, location and service',
+      'Visit arrival and departure confirmation',
+      'Daily care checklist for meals, mobility, hygiene and support',
+      'Family updates with completed visits and observations',
+      'Incident reporting and agency dashboard',
+    ],
+    technologies: ['Caregiver app', 'Family dashboard', 'Scheduling', 'Checklists', 'Reports'],
+  }),
+  createConceptProject({
+    slug: 'marketpos',
+    title: 'MarketPOS',
+    eyebrow: 'Point of Sale',
+    summary:
+      'MarketPOS is an offline sales and inventory application for grocery stores, minimarkets and small retail businesses.',
+    description:
+      'The app connects checkout directly with products, stock and financial records. It supports product scanning, receipts, customer credit, cash register control and daily sales reporting.',
+    applicationType: 'Offline desktop point-of-sale application',
+    problem:
+      'Small shops that calculate sales manually and update stock occasionally can face incorrect prices, missing products, cash differences and unclear profit calculations.',
+    workflow:
+      'Products are registered or imported. The seller scans products during checkout, the system calculates totals, records payment, prints receipts, updates stock and produces end-of-day cash reports.',
+    features: [
+      'Product catalog with barcode, category, price, quantity and supplier',
+      'Fast checkout with scanning, discounts and payment processing',
+      'Receipt printing or saving',
+      'Automatic stock update after each sale',
+      'Customer credit and unpaid balance tracking',
+      'Cash register and daily sales reports',
+    ],
+    technologies: ['Offline desktop', 'POS', 'Barcode', 'Inventory', 'Reports'],
+  }),
+  createConceptProject({
+    slug: 'traveldesk-pro',
+    title: 'TravelDesk Pro',
+    eyebrow: 'Travel Agency',
+    summary:
+      'TravelDesk Pro is a management solution for small travel agencies that organize flights, hotels, tours and customer reservations.',
+    description:
+      'The application centralizes customers, packages, documents, suppliers, payments and booking information. It helps agencies prepare complete travel files and track upcoming departures and unpaid balances.',
+    applicationType: 'Desktop travel-agency application',
+    problem:
+      'Travel agencies that keep reservations, customer documents and supplier information in separate files risk missing documents, payment confusion and incomplete travel information.',
+    workflow:
+      'The agency creates a customer profile, selects or creates a package, adds flights, hotels, activities and transport, records documents and payments, then generates a complete customer travel file.',
+    features: [
+      'Customer profiles with passport details and preferences',
+      'Travel packages with destinations, hotels, transport and prices',
+      'Reservation management for flights, hotels and excursions',
+      'Passport, visa, insurance and booking document storage',
+      'Supplier records for hotels, transport and guides',
+      'Payment tracking and travel-file generation',
+    ],
+    technologies: ['Desktop app', 'Reservations', 'Documents', 'Suppliers', 'Payments'],
+  }),
+  createConceptProject({
+    slug: 'associalink',
+    title: 'AssociaLink',
+    eyebrow: 'Nonprofit Platform',
+    summary:
+      'AssociaLink is a private platform for associations, charities, clubs and nonprofit organizations.',
+    description:
+      'The platform helps organizations manage members, donations, volunteers, beneficiaries, activities, expenses and transparency reports. It gives managers a clearer view of resources and how donations are used.',
+    applicationType: 'Private web platform',
+    problem:
+      'Associations that use notebooks and spreadsheets for members, donations and expenses can struggle to report clearly and maintain transparency.',
+    workflow:
+      'Administrators register members, donors, volunteers and beneficiaries. Donations, expenses and activities are recorded, resources are linked to campaigns, and managers generate activity and financial reports.',
+    features: [
+      'Member records with responsibilities and membership status',
+      'Donation tracking for money, products, donors and payment methods',
+      'Beneficiary records and assistance history',
+      'Volunteer availability, skills and participation tracking',
+      'Activity and event management',
+      'Expense tracking and transparency reports',
+    ],
+    technologies: ['Web platform', 'Donations', 'Volunteers', 'Expenses', 'Reports'],
+  }),
+  createConceptProject({
+    slug: 'insuradesk',
+    title: 'InsuraDesk',
+    eyebrow: 'Insurance Agency',
+    summary:
+      'InsuraDesk is a customer and policy-management application for small insurance agencies and independent agents.',
+    description:
+      'The application organizes customers, insurance policies, payments, renewals, claims and documents. It gives agencies reliable follow-up for each policy and customer file.',
+    applicationType: 'Desktop insurance-agency application',
+    problem:
+      'Insurance agencies must follow many policies with different expiration dates, and manual systems can cause missed renewals, incomplete claims and lost customer data.',
+    workflow:
+      'The agent creates a customer profile, registers policies, attaches contracts and documents, receives renewal reminders, and opens claim files when customers report incidents.',
+    features: [
+      'Customer profiles with identity, contact details and insured assets',
+      'Policy records for vehicle, home, business, health or travel insurance',
+      'Renewal reminders before expiration',
+      'Payment and premium tracking',
+      'Claim files with incidents, documents and status',
+      'Document archive and agency reports',
+    ],
+    technologies: ['Desktop app', 'Policies', 'Renewals', 'Claims', 'Reports'],
+  }),
+  createConceptProject({
+    slug: 'queuemate',
+    title: 'QueueMate',
+    eyebrow: 'Queue Management',
+    summary:
+      'QueueMate is a digital queue-management solution for clinics, public offices, banks and service centres.',
+    description:
+      'The system organizes waiting customers and directs them to the correct service desk. It improves reception clarity while giving management reports about waiting times, service duration and employee activity.',
+    applicationType: 'Tablet application plus customer display screen',
+    problem:
+      'Unorganized waiting areas create confusion, disputes, long queues and poor customer experience, while teams cannot measure how long people wait or how many are served.',
+    workflow:
+      'Customers select a service on a tablet or kiosk, receive a queue number, employees call the next customer from their interface, and display screens show the current number and desk.',
+    features: [
+      'Digital ticket generation by service type',
+      'Separate queues for payments, information, complaints and priority cases',
+      'Customer display screen for current numbers and desks',
+      'Employee interface for calling, transferring and completing tickets',
+      'Priority management for appointments or urgent cases',
+      'Waiting-time and service-performance reports',
+    ],
+    technologies: ['Tablet app', 'Display screen', 'Queue system', 'Priority rules', 'Analytics'],
+  }),
+  createConceptProject({
+    slug: 'cashcontrol-lite',
+    title: 'CashControl Lite',
+    eyebrow: 'Financial Management',
+    summary:
+      'CashControl Lite is a simple cash and expense management application for small businesses, startups, associations and independent professionals.',
+    description:
+      'The application helps users understand where money enters, where it is spent and how much cash remains available. It focuses on income, expenses, categories, cashbox, bank balances, receipts and monthly reporting.',
+    applicationType: 'Desktop financial-management application',
+    problem:
+      'Small businesses that record finances in notebooks or scattered spreadsheets struggle to understand current cash, control expenses and find supporting receipts.',
+    workflow:
+      'The administrator creates income and expense categories, records each operation with amount, date, payment method and receipt, and the app updates cash and bank balances before monthly reporting.',
+    features: [
+      'Income recording for sales, customer payments, fees and donations',
+      'Expense recording for rent, salaries, subscriptions and purchases',
+      'Transaction categories by project, department or payment method',
+      'Physical cashbox and bank account tracking',
+      'Receipt attachment for financial transactions',
+      'Monthly reports and budget alerts',
+    ],
+    technologies: ['Desktop app', 'Finance', 'Cashbox', 'Receipts', 'Budget alerts'],
+  }),
+]
+
 export const projectDetails = [
   {
     slug: 'criov',
@@ -366,6 +788,7 @@ export const projectDetails = [
     ],
     technologies: ['Mobile app', 'OCR', 'Document archive', 'Classification', 'Automation'],
   },
+  ...additionalProjectDetails,
 ]
 
 export function getProjectDetail(slug) {
