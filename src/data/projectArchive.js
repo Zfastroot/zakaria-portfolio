@@ -43,8 +43,91 @@ const knownProjects = [
   },
 ]
 
-const archiveProjects = Array.from({ length: 27 }, (_, index) => {
-  const number = index + 7
+const submittedProjects = [
+  {
+    title: 'Restora One',
+    category: 'Restaurant Management',
+    description:
+      'Restaurant system for orders, tables, menus, kitchen communication, payments, receipts and ingredient stock.',
+    technologies: ['Desktop app', 'Tablet app', 'POS'],
+    href: 'https://github.com/Zfastroot/',
+  },
+  {
+    title: 'Locami Property',
+    category: 'Property Management',
+    description:
+      'Rental-property management app for apartments, tenants, contracts, rent payments, expenses and documents.',
+    technologies: ['Desktop app', 'Rent tracking', 'Reports'],
+    href: 'https://github.com/Zfastroot/',
+  },
+  {
+    title: 'Auto-Ecole Connect',
+    category: 'Driving School Platform',
+    description:
+      'Private driving-school platform for registrations, lessons, instructors, schedules, payments, exams and vehicles.',
+    technologies: ['Web platform', 'Scheduling', 'Payments'],
+    href: 'https://github.com/Zfastroot/',
+  },
+  {
+    title: 'FitSphere Club',
+    category: 'Fitness Club App',
+    description:
+      'Gym management solution for memberships, member accounts, QR access, coach scheduling and class reservations.',
+    technologies: ['Mobile app', 'Dashboard', 'QR access'],
+    href: 'https://github.com/Zfastroot/',
+  },
+  {
+    title: 'Eventora Planner',
+    category: 'Event Management',
+    description:
+      'Event planner for customers, guests, suppliers, budgets, schedules, services, payments and event-day access.',
+    technologies: ['Desktop app', 'Mobile app', 'Budgets'],
+    href: 'https://github.com/Zfastroot/',
+  },
+  {
+    title: 'JurisDesk',
+    category: 'Legal Office App',
+    description:
+      'Secure case and document management application for lawyers, clients, legal matters, deadlines and payments.',
+    technologies: ['Secure desktop', 'Documents', 'Reminders'],
+    href: 'https://github.com/Zfastroot/',
+  },
+  {
+    title: 'KidNest Nursery',
+    category: 'Nursery Platform',
+    description:
+      'Private nursery platform connecting parents, caregivers, administration and directors around childcare operations.',
+    technologies: ['Web platform', 'Parent app', 'Attendance'],
+    href: 'https://github.com/Zfastroot/',
+  },
+  {
+    title: 'SalonEase',
+    category: 'Salon Management',
+    description:
+      'Beauty-salon and barbershop solution for appointments, employees, services, product stock and loyalty programs.',
+    technologies: ['Desktop app', 'Mobile app', 'Appointments'],
+    href: 'https://github.com/Zfastroot/',
+  },
+  {
+    title: 'StockPilot',
+    category: 'Stock Management',
+    description:
+      'Offline inventory application for products, purchases, sales, stock movements, low-stock alerts and reports.',
+    technologies: ['Offline desktop', 'Inventory', 'Barcode'],
+    href: 'https://github.com/Zfastroot/',
+  },
+  {
+    title: 'Wraqi Scan',
+    category: 'Document Scanning',
+    description:
+      'Mobile document-scanning app that extracts text, fills structured fields, classifies documents and creates searchable archives.',
+    technologies: ['Mobile app', 'OCR', 'Document archive'],
+    href: 'https://github.com/Zfastroot/',
+  },
+]
+
+const remainingPlaceholders = Array.from({ length: 17 }, (_, index) => {
+  const number = index + 17
 
   return {
     title: `Project ${String(number).padStart(2, '0')}`,
@@ -56,4 +139,4 @@ const archiveProjects = Array.from({ length: 27 }, (_, index) => {
   }
 })
 
-export const projectArchive = [...knownProjects, ...archiveProjects]
+export const projectArchive = [...knownProjects, ...submittedProjects, ...remainingPlaceholders]
