@@ -65,6 +65,16 @@ export function ProjectDetail({ project }) {
           <article className="project-detail__description" data-reveal>
             <h2>Project overview</h2>
             <p>{project.description}</p>
+            {project.demoUrl ? (
+              <div className="project-detail__demo">
+                <iframe
+                  src={project.demoUrl}
+                  title={`${project.title} demo video`}
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  allowFullScreen
+                />
+              </div>
+            ) : null}
             <Button href={project.externalUrl} icon={ArrowUpRight} target="_blank" rel="noreferrer">
               Go to Project
             </Button>

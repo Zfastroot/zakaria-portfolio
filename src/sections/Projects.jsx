@@ -1,4 +1,4 @@
-import { ArrowRight, FolderKanban, Smartphone } from 'lucide-react'
+import { ArrowRight, FolderKanban } from 'lucide-react'
 import { Container } from '../components/layout/Container.jsx'
 import { assetPath } from '../utils/assetPath.js'
 
@@ -15,11 +15,12 @@ const projects = [
   },
   {
     title: 'AI Chat Application',
-    status: 'ALX Final Project',
+    status: 'PFE Project',
     description:
-      'A full-stack intelligent chat application with real-time communication, image uploading, authentication and Gemini API integration.',
+      'A full-stack intelligent chat application built as a PFE project at Holberton School in partnership with ALX.',
     technologies: ['MERN', 'Vite', 'Clerk', 'Gemini API'],
     image: '/images/project-ai-chat-generated.png',
+    detailPath: '#/projects/ai-chat-application',
   },
   {
     title: 'AI Image Generator',
@@ -28,14 +29,17 @@ const projects = [
       'A Python desktop application that uses a pretrained Hugging Face model to generate images from text prompts.',
     technologies: ['Python', 'Hugging Face', 'Tkinter'],
     image: '/images/project-ai-image-generator-generated.png',
+    detailPath: '#/projects/ai-image-generator',
   },
   {
-    title: 'Mobile Chat Application',
+    title: 'GoChat Mobile Application',
     status: 'Graduation Project',
     description:
-      'A cross-platform real-time messaging application developed as my Computer Science graduation project.',
+      'A cross-platform real-time messaging application developed as my Computer Science final-year PFE project.',
     technologies: ['Flutter', 'WebSocket.io'],
-    icon: Smartphone,
+    image: '/images/project-gochat-logo.png',
+    imageStyle: 'logo',
+    detailPath: '#/projects/gochat-mobile-application',
   },
   {
     title: 'CRM Aven',
@@ -54,6 +58,7 @@ const projects = [
     technologies: ['Education platform', 'Courses', 'Teachers'],
     image: '/images/project-fhamni-logo.jpeg',
     imageStyle: 'logo',
+    detailPath: '#/projects/fhamni-academi',
   },
 ]
 
@@ -61,9 +66,9 @@ export function Projects() {
   return (
     <section className="projects section-band" id="projects" aria-labelledby="projects-title">
       <Container>
-        <p className="section-kicker">Selected Projects</p>
+        <p className="section-kicker">Projects</p>
         <h2 className="visually-hidden" id="projects-title">
-          Selected Projects
+          Projects
         </h2>
         <div className="project-grid">
           {projects.map((project) => (

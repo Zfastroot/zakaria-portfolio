@@ -492,6 +492,89 @@ export const projectDetails = [
     technologies: ['CRM', 'Project management', 'Finance tracking', 'Reporting', 'Team operations'],
   },
   {
+    slug: 'ai-chat-application',
+    title: 'AI Chat Application',
+    eyebrow: 'PFE Project',
+    summary:
+      'AI Chat Application is a full-stack intelligent chat app built as a PFE project at Holberton School in partnership with ALX.',
+    description:
+      'This project brings together modern real-time communication and AI assistance in one web application. It includes user authentication, image uploading, real-time messaging and Gemini API integration, with a clean Vite-based frontend and a MERN-style full-stack architecture.',
+    role: 'PFE project developer at Holberton School in partnership with ALX',
+    timeline: 'Holberton School / ALX PFE project',
+    externalUrl: 'https://www.youtube.com/watch?v=kuk0CE7vWqM',
+    demoUrl: 'https://www.youtube.com/embed/kuk0CE7vWqM',
+    applicationType: 'Full-stack AI chat web application',
+    problem:
+      'Many chat apps handle messaging only, while AI tools often live separately. This project combines real-time communication, media sharing, authentication and AI responses in one practical application.',
+    workflow:
+      'Users authenticate, open conversations, exchange real-time messages, upload images and interact with AI-powered responses through Gemini API integration. The app keeps the experience focused on fast communication and intelligent assistance.',
+    gallery: [],
+    features: [
+      'Real-time chat communication',
+      'User authentication and protected access',
+      'Image upload support inside conversations',
+      'Gemini API integration for intelligent responses',
+      'Modern Vite frontend experience',
+      'Full-stack project structure for production-style development',
+    ],
+    technologies: ['MERN', 'Vite', 'Clerk', 'Gemini API', 'Real-time chat'],
+  },
+  {
+    slug: 'ai-image-generator',
+    title: 'AI Image Generator',
+    eyebrow: 'Academic Project',
+    summary:
+      'AI Image Generator is a Python desktop application created while studying software engineering to test text-to-image models.',
+    description:
+      'This project was a smaller experimental application focused on learning how pretrained AI image models can be integrated into a desktop interface. It uses a Hugging Face model to transform text prompts into generated images through a simple Tkinter application.',
+    role: 'Software engineering learning project',
+    timeline: 'Holberton School / ALX learning project',
+    externalUrl: 'https://github.com/Zfastroot/',
+    applicationType: 'Python desktop AI image generation application',
+    problem:
+      'Testing generative AI models can be technical and command-line heavy. This project makes the experiment easier by wrapping prompt input and image output in a simple desktop interface.',
+    workflow:
+      'The user writes a prompt in the desktop app. The application sends it through a pretrained Hugging Face model, waits for the generated result and displays the output image inside the interface.',
+    gallery: [],
+    features: [
+      'Text prompt input for image generation',
+      'Pretrained Hugging Face model integration',
+      'Desktop interface built with Tkinter',
+      'Generated image preview inside the app',
+      'Small experimental AI workflow for model testing',
+      'Python-based implementation for fast prototyping',
+    ],
+    technologies: ['Python', 'Hugging Face', 'Tkinter', 'AI model testing', 'Desktop app'],
+  },
+  {
+    slug: 'gochat-mobile-application',
+    title: 'GoChat Mobile Application',
+    eyebrow: 'Graduation Project',
+    summary:
+      'GoChat is a cross-platform real-time messaging application built as a final-year Computer Science PFE project.',
+    description:
+      'GoChat was designed as a social chat application with the expected features of a modern messaging product: users, friends, online presence, real-time conversations and message exchange. It focuses on communication rather than video-feed scrolling, using Flutter for the mobile experience and WebSocket.io for live messaging.',
+    role: 'Computer Science graduation project developer',
+    timeline: 'Bachelor degree PFE project',
+    externalUrl: 'https://www.youtube.com/watch?v=jPb68yEq5k8',
+    demoUrl: 'https://www.youtube.com/embed/jPb68yEq5k8',
+    applicationType: 'Cross-platform mobile real-time chat application',
+    problem:
+      'A graduation chat app needs to prove real product behavior: user accounts, friends, online presence and live messaging, instead of only static screens or basic message storage.',
+    workflow:
+      'Users sign in, manage friends, see who is online and open real-time conversations. Messages are exchanged instantly through WebSocket.io, while the Flutter interface keeps the mobile experience smooth across platforms.',
+    gallery: [],
+    features: [
+      'Real-time one-to-one messaging',
+      'Online presence and friend-focused communication',
+      'Cross-platform mobile interface',
+      'WebSocket.io live communication layer',
+      'Chat flows inspired by modern social messaging apps',
+      'Graduation-ready PFE project structure',
+    ],
+    technologies: ['Flutter', 'WebSocket.io', 'Mobile app', 'Real-time chat', 'PFE project'],
+  },
+  {
     slug: 'fhamni-academi',
     title: 'Fhamni Academy',
     eyebrow: 'School App',
@@ -501,7 +584,7 @@ export const projectDetails = [
       'The platform centralizes academic and administrative activity in one organized system. It handles student records, course materials, attendance, parent monitoring, announcements, school operations and director-level visibility, replacing scattered paper files, Excel sheets and messaging groups.',
     role: 'Product concept and full-stack platform planning',
     timeline: 'Private web platform',
-    externalUrl: 'https://github.com/Zfastroot/',
+    externalUrl: 'https://www.tiktok.com/@fhamni.academy',
     applicationType: 'Private web platform',
     problem:
       'Schools often manage students, attendance, courses and parent communication with paper, spreadsheets and messaging apps, which creates scattered information and repeated manual work.',
