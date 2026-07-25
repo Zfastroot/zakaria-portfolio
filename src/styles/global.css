@@ -1238,6 +1238,54 @@ p {
   transform: rotate(3deg);
 }
 
+.project-detail__blueprint {
+  position: relative;
+  display: grid;
+  grid-template-columns: 0.72fr 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: clamp(2rem, 5vw, 3.4rem);
+  isolation: isolate;
+}
+
+.project-detail__blueprint::before {
+  position: absolute;
+  inset: 14% 8%;
+  z-index: -1;
+  border-radius: 999px;
+  background:
+    radial-gradient(circle at 35% 45%, color-mix(in srgb, var(--accent) 22%, transparent), transparent 48%),
+    radial-gradient(circle at 72% 55%, color-mix(in srgb, var(--accent-cyan) 16%, transparent), transparent 46%);
+  filter: blur(30px);
+  content: '';
+}
+
+.project-detail__blueprint article {
+  display: grid;
+  align-content: start;
+  gap: 0.85rem;
+  min-height: 230px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: clamp(1.1rem, 2.4vw, 1.5rem);
+  background: var(--card-background);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(18px);
+}
+
+.project-detail__blueprint strong {
+  color: var(--accent);
+  font-size: 0.8rem;
+  font-weight: 900;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.project-detail__blueprint span {
+  color: var(--text-secondary);
+  font-size: 1rem;
+  line-height: 1.75;
+}
+
 .project-detail__body {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(18rem, 0.45fr);

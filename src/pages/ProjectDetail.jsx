@@ -3,6 +3,8 @@ import { Button } from '../components/ui/Button.jsx'
 import { Container } from '../components/layout/Container.jsx'
 
 export function ProjectDetail({ project }) {
+  const hasGallery = project.gallery?.length > 0
+
   return (
     <main className="project-detail" id="main-content">
       <Container>
@@ -30,17 +32,34 @@ export function ProjectDetail({ project }) {
           </div>
         </section>
 
-        <section className="project-detail__gallery" aria-label={`${project.title} screenshots`}>
-          {project.gallery.map((image) => (
-            <figure
-              className={`project-shot ${image.featured ? 'project-shot--featured' : ''}`}
-              data-reveal
-              key={image.src}
-            >
-              <img src={image.src} alt={image.alt} width="736" height="440" />
-            </figure>
-          ))}
-        </section>
+        {hasGallery ? (
+          <section className="project-detail__gallery" aria-label={`${project.title} screenshots`}>
+            {project.gallery.map((image) => (
+              <figure
+                className={`project-shot ${image.featured ? 'project-shot--featured' : ''}`}
+                data-reveal
+                key={image.src}
+              >
+                <img src={image.src} alt={image.alt} width="736" height="440" />
+              </figure>
+            ))}
+          </section>
+        ) : (
+          <section className="project-detail__blueprint" aria-label={`${project.title} project structure`}>
+            <article data-reveal>
+              <strong>Application type</strong>
+              <span>{project.applicationType}</span>
+            </article>
+            <article data-reveal>
+              <strong>Problem solved</strong>
+              <span>{project.problem}</span>
+            </article>
+            <article data-reveal>
+              <strong>How it works</strong>
+              <span>{project.workflow}</span>
+            </article>
+          </section>
+        )}
 
         <section className="project-detail__body" aria-label={`${project.title} full description`}>
           <article className="project-detail__description" data-reveal>

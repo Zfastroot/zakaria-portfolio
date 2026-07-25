@@ -39,7 +39,7 @@ const knownProjects = [
     category: 'School App',
     description: 'Education platform concept for courses, teachers and bac-level study programs.',
     technologies: ['Education', 'Courses', 'Teachers'],
-    href: 'https://github.com/Zfastroot/',
+    href: '#/projects/fhamni-academi',
   },
 ]
 
@@ -50,7 +50,7 @@ const submittedProjects = [
     description:
       'Restaurant system for orders, tables, menus, kitchen communication, payments, receipts and ingredient stock.',
     technologies: ['Desktop app', 'Tablet app', 'POS'],
-    href: 'https://github.com/Zfastroot/',
+    href: '#/projects/restora-one',
   },
   {
     title: 'Locami Property',
@@ -58,7 +58,7 @@ const submittedProjects = [
     description:
       'Rental-property management app for apartments, tenants, contracts, rent payments, expenses and documents.',
     technologies: ['Desktop app', 'Rent tracking', 'Reports'],
-    href: 'https://github.com/Zfastroot/',
+    href: '#/projects/locami-property',
   },
   {
     title: 'Auto-Ecole Connect',
@@ -66,7 +66,7 @@ const submittedProjects = [
     description:
       'Private driving-school platform for registrations, lessons, instructors, schedules, payments, exams and vehicles.',
     technologies: ['Web platform', 'Scheduling', 'Payments'],
-    href: 'https://github.com/Zfastroot/',
+    href: '#/projects/auto-ecole-connect',
   },
   {
     title: 'FitSphere Club',
@@ -74,7 +74,7 @@ const submittedProjects = [
     description:
       'Gym management solution for memberships, member accounts, QR access, coach scheduling and class reservations.',
     technologies: ['Mobile app', 'Dashboard', 'QR access'],
-    href: 'https://github.com/Zfastroot/',
+    href: '#/projects/fitsphere-club',
   },
   {
     title: 'Eventora Planner',
@@ -82,7 +82,7 @@ const submittedProjects = [
     description:
       'Event planner for customers, guests, suppliers, budgets, schedules, services, payments and event-day access.',
     technologies: ['Desktop app', 'Mobile app', 'Budgets'],
-    href: 'https://github.com/Zfastroot/',
+    href: '#/projects/eventora-planner',
   },
   {
     title: 'JurisDesk',
@@ -90,7 +90,7 @@ const submittedProjects = [
     description:
       'Secure case and document management application for lawyers, clients, legal matters, deadlines and payments.',
     technologies: ['Secure desktop', 'Documents', 'Reminders'],
-    href: 'https://github.com/Zfastroot/',
+    href: '#/projects/jurisdesk',
   },
   {
     title: 'KidNest Nursery',
@@ -98,7 +98,7 @@ const submittedProjects = [
     description:
       'Private nursery platform connecting parents, caregivers, administration and directors around childcare operations.',
     technologies: ['Web platform', 'Parent app', 'Attendance'],
-    href: 'https://github.com/Zfastroot/',
+    href: '#/projects/kidnest-nursery',
   },
   {
     title: 'SalonEase',
@@ -106,7 +106,7 @@ const submittedProjects = [
     description:
       'Beauty-salon and barbershop solution for appointments, employees, services, product stock and loyalty programs.',
     technologies: ['Desktop app', 'Mobile app', 'Appointments'],
-    href: 'https://github.com/Zfastroot/',
+    href: '#/projects/salonease',
   },
   {
     title: 'StockPilot',
@@ -114,7 +114,7 @@ const submittedProjects = [
     description:
       'Offline inventory application for products, purchases, sales, stock movements, low-stock alerts and reports.',
     technologies: ['Offline desktop', 'Inventory', 'Barcode'],
-    href: 'https://github.com/Zfastroot/',
+    href: '#/projects/stockpilot',
   },
   {
     title: 'Wraqi Scan',
@@ -122,7 +122,7 @@ const submittedProjects = [
     description:
       'Mobile document-scanning app that extracts text, fills structured fields, classifies documents and creates searchable archives.',
     technologies: ['Mobile app', 'OCR', 'Document archive'],
-    href: 'https://github.com/Zfastroot/',
+    href: '#/projects/wraqi-scan',
   },
 ]
 

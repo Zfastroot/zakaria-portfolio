@@ -128,6 +128,7 @@
 
   .project-detail__hero,
   .project-detail__body,
+  .project-detail__blueprint,
   .all-projects__hero {
     grid-template-columns: 1fr;
   }
@@ -283,6 +284,10 @@
 
   .project-shot img {
     min-height: 210px;
+  }
+
+  .project-detail__blueprint article {
+    min-height: 0;
   }
 
   .contact-actions,
