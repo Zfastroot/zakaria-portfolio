@@ -68,15 +68,45 @@
   }
 
   .hero__grid {
+    display: flex;
+    flex-direction: column;
     grid-template-columns: 1fr;
   }
 
   .hero__content {
+    display: contents;
     max-width: 44rem;
   }
 
+  .hero .availability,
+  .hero h1,
+  .hero__role,
+  .hero__intro,
+  .hero__actions,
+  .hero__feature-grid {
+    width: 100%;
+    max-width: 44rem;
+  }
+
+  .hero .availability,
+  .hero h1,
+  .hero__role,
+  .hero__intro {
+    order: 1;
+  }
+
   .hero__visual {
+    order: 2;
+    width: 100%;
     min-height: 610px;
+  }
+
+  .hero__actions {
+    order: 3;
+  }
+
+  .hero__feature-grid {
+    order: 4;
   }
 
   .hero-project-badge {
@@ -208,6 +238,10 @@
     font-size: 1rem;
   }
 
+  .hero__intro {
+    margin-bottom: 1rem;
+  }
+
   .hero__actions {
     align-items: stretch;
     flex-direction: column;
@@ -310,7 +344,8 @@
   }
 
   .hero__visual {
-    min-height: 520px;
+    min-height: 430px;
+    margin-block: 0.35rem 1rem;
   }
 
   .hero__portrait {
@@ -380,7 +415,7 @@
   }
 
   .hero__visual {
-    min-height: 450px;
+    min-height: 390px;
   }
 
   .hero__portrait {
