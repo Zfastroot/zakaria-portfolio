@@ -1,5 +1,6 @@
 import { ArrowRight, FolderKanban, Smartphone } from 'lucide-react'
 import { Container } from '../components/layout/Container.jsx'
+import { assetPath } from '../utils/assetPath.js'
 
 const projects = [
   {
@@ -76,7 +77,7 @@ export function Projects() {
               <div className="project-card__media">
                 {project.image ? (
                   <img
-                    src={project.image}
+                    src={assetPath(project.image)}
                     alt={`${project.title} preview`}
                     width="640"
                     height="360"

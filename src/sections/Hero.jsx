@@ -9,6 +9,7 @@ import {
 import { createElement } from 'react'
 import { Container } from '../components/layout/Container.jsx'
 import { Button } from '../components/ui/Button.jsx'
+import { assetPath } from '../utils/assetPath.js'
 
 const featureCards = [
   {
@@ -94,7 +95,7 @@ export function Hero() {
 
           <img
             className="hero__portrait"
-            src="/images/hero-zakaria-supplied-transparent.png"
+            src={assetPath('/images/hero-zakaria-supplied-transparent.png')}
             alt="Zakaria Amchich standing in a beige overshirt"
             width="1086"
             height="1448"

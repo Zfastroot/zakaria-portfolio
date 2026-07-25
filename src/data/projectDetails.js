@@ -1,3 +1,5 @@
+import { assetPath } from '../utils/assetPath.js'
+
 export const projectDetails = [
   {
     slug: 'criov',
@@ -12,16 +14,16 @@ export const projectDetails = [
     externalUrl: 'https://criov.com/',
     gallery: [
       {
-        src: '/images/detail-criov-analyze.png',
+        src: assetPath('/images/detail-criov-analyze.png'),
         alt: 'Criov analytics dashboard preview',
       },
       {
-        src: '/images/detail-criov-hero.png',
+        src: assetPath('/images/detail-criov-hero.png'),
         alt: 'Criov AI powered quiz maker interface',
         featured: true,
       },
       {
-        src: '/images/detail-criov-share.png',
+        src: assetPath('/images/detail-criov-share.png'),
         alt: 'Criov sharing workflow preview',
       },
     ],
@@ -46,16 +48,16 @@ export const projectDetails = [
     externalUrl: 'https://www.capterra.com/p/10022252/CRM-Aven/',
     gallery: [
       {
-        src: '/images/detail-crm-aven-1.png',
+        src: assetPath('/images/detail-crm-aven-1.png'),
         alt: 'CRM Aven invoice and finance preview',
       },
       {
-        src: '/images/detail-crm-aven-2.png',
+        src: assetPath('/images/detail-crm-aven-2.png'),
         alt: 'CRM Aven dashboard and mobile preview',
         featured: true,
       },
       {
-        src: '/images/detail-crm-aven-3.png',
+        src: assetPath('/images/detail-crm-aven-3.png'),
         alt: 'CRM Aven mobile and CRM workflow preview',
       },
     ],

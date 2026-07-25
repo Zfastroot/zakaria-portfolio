@@ -1,6 +1,7 @@
 import { Download } from 'lucide-react'
 import { Container } from '../components/layout/Container.jsx'
 import { Button } from '../components/ui/Button.jsx'
+import { assetPath } from '../utils/assetPath.js'
 
 export function About() {
   return (
@@ -10,7 +11,7 @@ export function About() {
           <div className="about-card__media">
             <img
               className="about-card__image about-card__image--light"
-              src="/images/about-zakaria-light.png"
+              src={assetPath('/images/about-zakaria-light.png')}
               alt="Zakaria Amchich portrait"
               width="1254"
               height="1254"
@@ -18,7 +19,7 @@ export function About() {
             />
             <img
               className="about-card__image about-card__image--dark"
-              src="/images/about-zakaria-dark.png"
+              src={assetPath('/images/about-zakaria-dark.png')}
               alt="Zakaria Amchich portrait"
               width="1254"
               height="1254"
@@ -42,7 +43,7 @@ export function About() {
               real problem, design a practical solution and then build the
               technology needed to deliver it.
             </p>
-            <Button href="/cv/zakaria-amchich-cv.pdf" icon={Download} variant="secondary">
+            <Button href={assetPath('/cv/zakaria-amchich-cv.pdf')} icon={Download} variant="secondary">
               Download CV
             </Button>
           </div>
