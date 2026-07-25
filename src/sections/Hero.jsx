@@ -31,7 +31,7 @@ const featureCards = [
 
 export function Hero() {
   return (
-    <section className="hero" aria-labelledby="hero-title">
+    <section className="hero" id="home" aria-labelledby="hero-title">
       <Container className="hero__grid">
         <div className="hero__content" data-reveal>
           <p className="availability">

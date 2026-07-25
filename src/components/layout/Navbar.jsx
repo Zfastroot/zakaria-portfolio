@@ -25,7 +25,7 @@ export function Navbar() {
         Skip to content
       </a>
       <nav className="nav container" aria-label="Main navigation">
-        <a className="brand" href="/" aria-label="Zakaria Amchich home">
+        <a className="brand" href="#home" aria-label="Zakaria Amchich home">
           <span>Z</span>
           <span>A</span>
         </a>
