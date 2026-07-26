@@ -3,6 +3,7 @@ import {
   BarChart3,
   BrainCircuit,
   BriefcaseBusiness,
+  Clapperboard,
   Code2,
   MessageCircle,
 } from 'lucide-react'
@@ -16,16 +17,25 @@ const featureCards = [
     icon: Code2,
     title: 'Full-Stack Development',
     description: 'End-to-end solutions',
+    href: '#/services/full-stack-development',
   },
   {
     icon: BrainCircuit,
     title: 'AI & Data Science',
     description: 'Intelligent insights',
+    href: '#/services/ai-data-science',
   },
   {
     icon: BriefcaseBusiness,
     title: 'Freelance Solutions',
     description: 'Client-focused delivery',
+    href: '#/services/freelance-development',
+  },
+  {
+    icon: Clapperboard,
+    title: 'Multimedia Services',
+    description: 'Visual content support',
+    href: '#/services/multimedia-services',
   },
 ]
 
@@ -68,14 +78,14 @@ export function Hero() {
           </div>
 
           <div className="hero__feature-grid" aria-label="Core services">
-            {featureCards.map(({ icon: Icon, title, description }) => (
-              <article className="hero-feature" data-reveal key={title}>
+            {featureCards.map(({ icon: Icon, title, description, href }) => (
+              <a className="hero-feature" data-reveal href={href} key={title}>
                 {createElement(Icon, { 'aria-hidden': true, size: 30 })}
                 <div>
                   <h2>{title}</h2>
                   <p>{description}</p>
                 </div>
-              </article>
+              </a>
             ))}
           </div>
         </div>
