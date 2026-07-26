@@ -30,7 +30,7 @@ export function Skills() {
             const ToggleIcon = isOpen ? X : Plus
 
             return (
-              <article className={`skill-card ${isOpen ? 'skill-card--open' : ''}`} data-reveal key={group.title}>
+              <article className={`skill-card ${isOpen ? 'skill-card--open' : ''}`} key={group.title}>
                 <div className="skill-card__header">
                   <h3>{group.title}</h3>
                   {hiddenCount > 0 ? (
