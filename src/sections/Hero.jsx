@@ -2,7 +2,6 @@ import {
   ArrowRight,
   BarChart3,
   BrainCircuit,
-  BriefcaseBusiness,
   Clapperboard,
   Code2,
   MessageCircle,
@@ -24,12 +23,6 @@ const featureCards = [
     title: 'AI & Data Science',
     description: 'Intelligent insights',
     href: '#/services/ai-data-science',
-  },
-  {
-    icon: BriefcaseBusiness,
-    title: 'Freelance Solutions',
-    description: 'Client-focused delivery',
-    href: '#/services/freelance-development',
   },
   {
     icon: Clapperboard,

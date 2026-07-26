@@ -370,8 +370,8 @@ p {
 
 .hero__feature-grid {
   display: grid;
-  max-width: 680px;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  max-width: 575px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1rem;
 }
 
