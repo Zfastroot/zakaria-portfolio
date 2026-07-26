@@ -739,8 +739,11 @@ p {
 }
 
 .service-card {
+  display: flex;
+  flex-direction: column;
   min-height: 220px;
   padding: 1.55rem 1.45rem;
+  color: inherit;
 }
 
 .service-card svg {
@@ -765,6 +768,26 @@ p {
 .service-card p {
   margin: 0;
   font-size: 0.98rem;
+}
+
+.service-card__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-top: auto;
+  padding-top: 1.1rem;
+  color: var(--accent);
+  font-size: 0.86rem;
+  font-weight: 900;
+}
+
+.service-detail__meta {
+  align-content: start;
+}
+
+.service-detail__meta > svg {
+  color: var(--accent);
+  filter: drop-shadow(0 14px 22px color-mix(in srgb, var(--accent) 22%, transparent));
 }
 
 .skill-grid {

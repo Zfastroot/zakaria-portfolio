@@ -1,33 +1,7 @@
-import { BarChart3, BrainCircuit, Globe2, Rocket } from 'lucide-react'
+import { ArrowRight } from 'lucide-react'
 import { createElement } from 'react'
 import { Container } from '../components/layout/Container.jsx'
-
-const services = [
-  {
-    icon: Globe2,
-    title: 'Web Applications',
-    description:
-      'Modern, responsive and scalable websites, dashboards and management applications.',
-  },
-  {
-    icon: BrainCircuit,
-    title: 'AI Solutions',
-    description:
-      'AI integrations, intelligent assistants, automation and computer-vision concepts.',
-  },
-  {
-    icon: BarChart3,
-    title: 'Data Analysis',
-    description:
-      'Data cleaning, statistical analysis, visualization, machine learning and business insights.',
-  },
-  {
-    icon: Rocket,
-    title: 'Freelance Development',
-    description:
-      'End-to-end technical support, from problem definition and planning to development and delivery.',
-  },
-]
+import { services } from '../data/services.js'
 
 export function Services() {
   return (
@@ -38,12 +12,16 @@ export function Services() {
           Services
         </h2>
         <div className="service-grid">
-          {services.map(({ icon: Icon, title, description }) => (
-            <article className="service-card" data-reveal key={title}>
+          {services.map(({ icon: Icon, slug, title, shortDescription }) => (
+            <a className="service-card" data-reveal href={`#/services/${slug}`} key={title}>
               {createElement(Icon, { 'aria-hidden': true, size: 44 })}
               <h3>{title}</h3>
-              <p>{description}</p>
-            </article>
+              <p>{shortDescription}</p>
+              <span className="service-card__link">
+                Explore service
+                <ArrowRight aria-hidden="true" size={16} />
+              </span>
+            </a>
           ))}
         </div>
       </Container>
