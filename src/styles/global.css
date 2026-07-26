@@ -797,8 +797,43 @@ p {
 }
 
 .skill-card {
-  min-height: 165px;
+  min-height: 126px;
   padding: 1.2rem 1.25rem;
+}
+
+.skill-card--open {
+  min-height: 165px;
+}
+
+.skill-card__header {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 0.8rem;
+}
+
+.skill-card__toggle {
+  display: inline-grid;
+  flex: 0 0 auto;
+  width: 30px;
+  height: 30px;
+  place-items: center;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--accent);
+  background: color-mix(in srgb, var(--surface) 62%, transparent);
+  cursor: pointer;
+  transition:
+    transform var(--transition-base),
+    border-color var(--transition-base),
+    background var(--transition-base);
+}
+
+.skill-card__toggle:hover,
+.skill-card__toggle:focus-visible {
+  transform: translateY(-1px);
+  border-color: color-mix(in srgb, var(--accent) 70%, var(--border));
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
 }
 
 .skill-pills {
@@ -807,7 +842,8 @@ p {
   gap: 0.72rem;
 }
 
-.skill-pills span {
+.skill-pills span,
+.skill-pill-more {
   display: inline-flex;
   min-height: 32px;
   align-items: center;
@@ -819,6 +855,17 @@ p {
   background: color-mix(in srgb, var(--surface) 55%, transparent);
   font-size: 0.86rem;
   font-weight: 600;
+}
+
+.skill-pill-more {
+  color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
+  cursor: pointer;
+}
+
+.skill-pill-more:hover,
+.skill-pill-more:focus-visible {
+  border-color: color-mix(in srgb, var(--accent) 72%, var(--border));
 }
 
 .project-grid {
