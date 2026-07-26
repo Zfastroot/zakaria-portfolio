@@ -1,32 +1,5 @@
 import { Container } from '../components/layout/Container.jsx'
-
-const skillGroups = [
-  {
-    title: 'Languages',
-    skills: ['Python', 'JavaScript', 'PHP', 'C/C++'],
-  },
-  {
-    title: 'Frameworks & Libraries',
-    skills: [
-      'React',
-      'Django',
-      'Node.js',
-      'Express.js',
-      'Laravel',
-      'Flutter',
-      'TensorFlow',
-      'Hugging Face',
-    ],
-  },
-  {
-    title: 'Databases',
-    skills: ['MongoDB', 'MySQL', 'PostgreSQL'],
-  },
-  {
-    title: 'Tools & Others',
-    skills: ['Figma', 'Scikit-learn', 'Git', 'Docker'],
-  },
-]
+import { skillGroups } from '../data/skills.js'
 
 export function Skills() {
   return (

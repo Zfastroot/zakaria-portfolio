@@ -1,1 +1,56 @@
-export const skillGroups = []
+export const skillGroups = [
+  {
+    title: 'Languages',
+    skills: ['Python', 'JavaScript', 'PHP', 'C', 'C++', 'Shell Scripting', 'SQL', 'HTML5', 'CSS3'],
+  },
+  {
+    title: 'Frameworks & Libraries',
+    skills: [
+      'React',
+      'Vite',
+      'Node.js',
+      'Express.js',
+      'Django',
+      'Laravel',
+      'Flutter',
+      'Tkinter',
+      'Clerk',
+      'WebSocket.io',
+      'Gemini API',
+    ],
+  },
+  {
+    title: 'AI, Data & Analytics',
+    skills: [
+      'TensorFlow',
+      'Hugging Face',
+      'Pandas',
+      'NumPy',
+      'Scikit-learn',
+      'Matplotlib',
+      'Seaborn',
+      'Power BI',
+      'Machine Learning',
+      'OCR',
+    ],
+  },
+  {
+    title: 'Databases',
+    skills: ['MongoDB', 'MySQL', 'PostgreSQL', 'Database Design'],
+  },
+  {
+    title: 'Tools & Others',
+    skills: [
+      'Git',
+      'GitHub',
+      'Docker',
+      'Figma',
+      'Canva',
+      'REST APIs',
+      'Deployment',
+      'Excel',
+      'Dashboards',
+      'QR & Barcode',
+    ],
+  },
+]

@@ -792,12 +792,12 @@ p {
 
 .skill-grid {
   display: grid;
-  grid-template-columns: 0.8fr 1.65fr 0.9fr 0.95fr;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 1.35rem;
 }
 
 .skill-card {
-  min-height: 140px;
+  min-height: 165px;
   padding: 1.2rem 1.25rem;
 }
 
